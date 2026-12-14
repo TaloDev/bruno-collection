@@ -22,7 +22,9 @@ docs: |-
   Search for players.
 
   **Authentication**
-  - Required scope: `read:players`.
+  - Required scopes: `read:players` and `search:players`.
 
   **Query**
-  - `query` - Search by IDs, prop values, alias identifiers, and display names.
+  - `query` - Search by full player IDs, prop values, alias identifiers, and display names.
+
+  For security, `count` is the number of players on the page (not the total number of matches).
